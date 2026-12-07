@@ -6,7 +6,7 @@
 
 ```
 Branch attivo:        main
-Commit di riferimento: 313fcc81be48567cc0f7a3d66f51d54e1d8088a6
+Commit di riferimento: d06f15e148301c4936616045cff758f7ee1a5f1c
 Data snapshot:        2026-07-02
 ```
 
